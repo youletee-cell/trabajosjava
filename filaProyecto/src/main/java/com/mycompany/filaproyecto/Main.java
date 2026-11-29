@@ -9,20 +9,34 @@ package com.mycompany.filaproyecto;
  * @author Youletee
  */
 public class Main {
-    public static void main(String[] args) {
-        pila p = new pila();
 
+    public static void main(String[] args) {
+
+        System.out.println("----- PILA -----");
+        pila p = new pila();
         p.push(10);
         p.push(20);
         p.push(30);
-        System.out.println(p);                       // tope->[30]->[20]->[10]->null
-        System.out.println("Tamaño: " + p.size());  // 3
-        System.out.println("Peek: " + p.peek());    // 30
+        System.out.println(p);
+        System.out.println("Tamaño: " + p.size());
+        System.out.println("Peek: " + p.peek());
+        System.out.println("Pop: " + p.pop());
+        System.out.println(p);
+        System.out.println("¿Está el 10? " + p.buscar(10));
+        System.out.println("¿Está vacía? " + p.estaVacia());
 
-        System.out.println("Pop: " + p.pop());      // 30
-        System.out.println(p);                       // tope->[20]->[10]->null
-
-        System.out.println("¿Está el 10? " + p.buscar(10)); // true
-        System.out.println("¿Está vacía? " + p.estaVacia()); // false
+        System.out.println();
+        System.out.println("----- COLA -----");
+        cola c = new cola();
+        c.enqueue(10);
+        c.enqueue(20);
+        c.enqueue(30);
+        System.out.println(c);
+        System.out.println("Tamaño: " + c.size());
+        System.out.println("Peek: " + c.peek());
+        System.out.println("Dequeue: " + c.dequeue());
+        System.out.println(c);
+        System.out.println("¿Está el 30? " + c.buscar(30));
+        System.out.println("¿Está vacía? " + c.estaVacia());
     }
 }
